@@ -1,0 +1,9 @@
+<launch>
+    <node pkg="turtlesim" exec="turtlesim_node" name="turtlesim_catch_them_all">
+    </node>
+    <node pkg="turtle_eater_controller" exec="turtle_spawner">
+        <param name="timer" value="0.5"/>
+    </node>
+    <node pkg="turtle_eater_controller" exec="turtle_controller">
+    </node>
+</launch>
